@@ -105,3 +105,6 @@ pip install -r requirements-dev.txt
 pytest
 ```
 Tests use mocks for Git/GitHub and Claude Code events; no real repository or network is needed.
+
+## Author
+Yuliya Los. Licensed under MIT (see `LICENSE`).

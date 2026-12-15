@@ -3,6 +3,15 @@
   "displayName": "Funny Programming with Julia",
   "version": "0.1.0",
   "description": "Humorous, context-aware (Russian) notifications for Claude Code sessions. Monitoring only: never blocks tools, edits code or touches Git.",
+  "author": {
+    "name": "Yuliya Los"
+  },
   "license": "MIT",
-  "keywords": ["humor", "hooks", "notifications", "code-review", "security"]
+  "keywords": [
+    "humor",
+    "hooks",
+    "notifications",
+    "code-review",
+    "security"
+  ]
 }

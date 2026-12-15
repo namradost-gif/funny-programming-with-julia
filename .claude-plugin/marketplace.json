@@ -1,6 +1,6 @@
 {
   "name": "funny-programming-marketplace",
-  "owner": {"name": "Julia"},
+  "owner": {"name": "Yuliya Los"},
   "plugins": [
     {"name": "funny-programming-with-julia", "source": "./", "description": "Humorous Russian notifications for Claude Code sessions"}
   ]
