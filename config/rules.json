@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "language": "ru",
+  "cooldown_seconds": 0,
+  "rules": {
+    "rule_01": {"enabled": true},
+    "rule_02": {"enabled": true},
+    "rule_03": {"enabled": true, "min_files_changed": 5, "min_lines_changed": 300},
+    "rule_04": {"enabled": true},
+    "rule_05": {"enabled": true, "min_completed_reviews": 2},
+    "rule_06": {"enabled": true, "context_threshold_percent": 70},
+    "rule_07": {"enabled": true, "max_file_size_kb": 500, "max_lines": 10000, "small_read_limit_lines": 2000},
+    "rule_08": {"enabled": true, "max_duration_minutes": 30},
+    "rule_09": {"enabled": true, "min_errors": 5, "min_critical_errors": 3},
+    "rule_10": {"enabled": true, "max_skills": 5, "window_minutes": 10},
+    "rule_11": {"enabled": true, "min_agents": 2, "max_duration_hours": 2},
+    "rule_12": {"enabled": true, "max_session_hours": 4}
+  }
+}

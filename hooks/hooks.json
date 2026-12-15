@@ -1,0 +1,106 @@
+{
+  "description": "Funny Programming with Julia - monitoring hooks (non-blocking)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ],
+        "matcher": "Read|Write|Edit|MultiEdit|NotebookEdit|Bash|Skill"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ],
+        "matcher": "Bash|Skill|Write|Edit|MultiEdit|NotebookEdit|TaskUpdate|TodoWrite"
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "TaskCompleted": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/event_handler.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

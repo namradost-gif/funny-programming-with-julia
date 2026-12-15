@@ -1,0 +1,7 @@
+{
+  "name": "funny-programming-marketplace",
+  "owner": {"name": "Julia"},
+  "plugins": [
+    {"name": "funny-programming-with-julia", "source": "./", "description": "Humorous Russian notifications for Claude Code sessions"}
+  ]
+}
